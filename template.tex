@@ -292,13 +292,27 @@ $if(tables)$
 \usepackage{colortbl,needspace,etoolbox}
 \definecolor{DocBuilderTableHeader}{HTML}{D8E1E7}
 \definecolor{DocBuilderTableBand}{HTML}{F1F5F7}
-\newcommand{\DocBuilderTableHeaderCell}{\cellcolor{DocBuilderTableHeader}}
+\newcommand{\DocBuilderTableHeaderCell}{\cellcolor{DocBuilderTableHeader}\sffamily}
 \newcommand{\DocBuilderTableBandCell}{\cellcolor{DocBuilderTableBand}}
+\newif\ifDocBuilderPandocTable
+\makeatletter
 \BeforeBeginEnvironment{longtable}{\Needspace{8\baselineskip}}
 \AtBeginEnvironment{longtable}{%
   \setlength{\tabcolsep}{4pt}%
   \setlength{\extrarowheight}{2pt}%
+  \ifDocBuilderPandocTable
+    % Pandoc omits outer padding with @{}, including in multicolumn cells.
+    % Restore it and reserve its width so fills and rules share both edges.
+    \addtolength{\columnwidth}{-2\tabcolsep}%
+    \pretocmd{\@classv}{%
+      \ifnum\@chclass=5\relax % array's @{...} preamble insert
+        \ifx\@nextchar\@empty\def\@nextchar{\hskip\tabcolsep}\fi
+      \fi}{}{}%
+    \setlength{\aboverulesep}{0pt}%
+    \setlength{\belowrulesep}{0pt}%
+  \fi
 }
+\makeatother
 $if(multirow)$
 \usepackage{multirow}
 $endif$

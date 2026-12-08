@@ -27,7 +27,12 @@ function Table(tbl)
       banded = not banded
     end
   end
-  return tbl
+  -- Keep the PDF layout local to this Pandoc table, including its repeated head.
+  return {
+    pandoc.RawBlock('latex', '\\begingroup\\csname DocBuilderPandocTabletrue\\endcsname'),
+    tbl,
+    pandoc.RawBlock('latex', '\\endgroup')
+  }
 end
 
 function Pandoc(doc)
