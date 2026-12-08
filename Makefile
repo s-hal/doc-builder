@@ -37,6 +37,7 @@ prepare:
 
 render:
 	$(PANDOC) $(BODY) \
+		--from=citation-reader.lua \
 		--verbose \
 		--template=$(TEMPLATE) \
 		--metadata-file=$(METADATA) \
@@ -48,7 +49,8 @@ render:
 		--lua-filter=document-defaults.lua \
 		--citeproc \
 		--bibliography references.bib \
-		--csl elsevier-with-titles.csl \
+		--csl doc-builder.csl \
+		--lua-filter=reference-sections.lua \
 		--lua-filter=section-number.lua \
 		--highlight-style=tango \
 		-V linkcolor:blue \

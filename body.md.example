@@ -9,7 +9,8 @@ deployments in a federation or similar multi-party environment.
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
 "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
-interpreted as described in RFC2119 [@RFC2119].
+interpreted as described in BCP 14 [@!RFC2119; @!RFC8174] when they appear
+in all capitals.
 
 Text in italics is non-normative. All other text is normative unless otherwise
 stated.

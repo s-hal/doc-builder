@@ -1,3 +1,6 @@
+% Use openfed.<short-name> for specifications published by The Swedish Internet Foundation.
+% Deprecated keys are kept for existing documents. Cite only one key per specification in a document.
+
  @Article{lazy-dog,
    author =	{Various},
    title = {Current Notes},
@@ -53,40 +56,81 @@
     abstract =  {This specification registers cryptographic algorithms and identifiers to be used with the JSON Web Signature (JWS), JSON Web Encryption (JWE), and JSON Web Key (JWK) specifications. It defines several IANA registries for these identifiers.},
 }
 
-@techreport{saml-core-2.0-os,
-  author = {Scott Cantor},
+@techreport{SAML2Core,
+  editor = {Scott Cantor and John Kemp and Rob Philpott and Eve Maler},
   title =	{Assertions and Protocols for the OASIS Security Assertion Markup Language (SAML) V2.0},
   type = {OASIS Standard},
   url = {http://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf},
   publisher =	 {OASIS},
-  month = {March},
-  year = 2015,
+  month = mar,
+  day = 15,
+  year = 2005,
 }
 
-@techreport{saml-metadata-2.0-os,
-  author =	 {Scott Cantor},
+% Deprecated citation key. Use SAML2Core in new documents.
+@techreport{saml-core-2.0-os,
+  editor = {Scott Cantor and John Kemp and Rob Philpott and Eve Maler},
+  title =	{Assertions and Protocols for the OASIS Security Assertion Markup Language (SAML) V2.0},
+  type = {OASIS Standard},
+  url = {http://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf},
+  publisher =	 {OASIS},
+  month = mar,
+  day = 15,
+  year = 2005,
+}
+
+@techreport{SAML2Meta,
+  editor = {Scott Cantor and Jahan Moreh and Rob Philpott and Eve Maler},
   title =	 {Metadata for the OASIS Security Assertion Markup Language (SAML) V2.0},
   type = {OASIS Standard},
   url = {http://docs.oasis-open.org/security/saml/v2.0/saml-metadata-2.0-os.pdf},
   publisher =	 {OASIS},
   year =	 2005,
-  month = {March},
+  month = mar,
+  day = 15,
 }
 
-@techreport{SAML2SubjId,
-  author = {Scott Cantor},
+% Deprecated citation key. Use SAML2Meta in new documents.
+@techreport{saml-metadata-2.0-os,
+  editor = {Scott Cantor and Jahan Moreh and Rob Philpott and Eve Maler},
+  title =	 {Metadata for the OASIS Security Assertion Markup Language (SAML) V2.0},
+  type = {OASIS Standard},
+  url = {http://docs.oasis-open.org/security/saml/v2.0/saml-metadata-2.0-os.pdf},
+  publisher =	 {OASIS},
+  year =	 2005,
+  month = mar,
+  day = 15,
+}
+
+@techreport{SAML-SubjectID-v1.0,
+  editor = {Scott Cantor},
   title = {SAML V2.0 Subject Identifier Attributes Profile Version 1.0},
   type = {OASIS Committee Specification},
   url = {https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/cs01/saml-subject-id-attr-v1.0-cs01.pdf},
   publisher = {OASIS},
   year = 2019,
-  month = {January},
+  month = jan,
+  day = 16,
+}
+
+% Deprecated citation key. Use SAML-SubjectID-v1.0 in new documents.
+@techreport{SAML2SubjId,
+  editor = {Scott Cantor},
+  title = {SAML V2.0 Subject Identifier Attributes Profile Version 1.0},
+  type = {OASIS Committee Specification},
+  url = {https://docs.oasis-open.org/security/saml-subject-id-attr/v1.0/cs01/saml-subject-id-attr-v1.0-cs01.pdf},
+  publisher = {OASIS},
+  year = 2019,
+  month = jan,
+  day = 16,
 }
 
 @techreport{sstc-saml-assurance-profile-cs-01,
   title = "{SAML V2.0 Identity Assurance Profiles}",
-  author = "RL “Bob” Morgan and Paul Madsen and Scott Cantor",
-  year = "2015",
+  editor = "RL “Bob” Morgan and Paul Madsen and Scott Cantor",
+  year = 2010,
+  month = nov,
+  day = 5,
   publisher = {OASIS},
   institution = "{OASIS}",
   type = "OASIS Committee Specification",
@@ -111,6 +155,17 @@
   publisher = {Shibboleth},
 }
 
+@techreport{openfed.grie,
+  author = {Stefan Halén},
+  title = {Group Representative Information Exchange V1.0.0},
+  type = {Specification},
+  url = {https://wiki.federationer.internetstiftelsen.se/x/JYB3Aw},
+  publisher = {The Swedish Internet Foundation},
+  year = 2023,
+  month = {August},
+}
+
+% Deprecated citation key. Use openfed.grie in new documents.
 @techreport{grie,
   author = {Stefan Halén},
   title = {Group Representative Information Exchange V1.0.0},
@@ -121,6 +176,17 @@
   month = {August},
 }
 
+@techreport{openfed.sseg,
+  author = {Stefan Halén},
+  title = {SAML Schema Extension GroupRepresentative V1.0.0},
+  type = {Specification},
+  url = {https://wiki.federationer.internetstiftelsen.se/x/KYB3Aw},
+  publisher = {The Swedish Internet Foundation},
+  year = 2023,
+  month = {August},
+}
+
+% Deprecated citation key. Use openfed.sseg in new documents.
 @techreport{sseg,
   author = {Stefan Halén},
   title = {SAML Schema Extension GroupRepresentative V1.0.0},
@@ -131,6 +197,17 @@
   month = {August},
 }
 
+@techreport{openfed.ftf,
+  author = {Robert Sundin},
+  title = {Fedvis Trust Framework},
+  type = {Specification},
+  url = {https://wiki.federationer.internetstiftelsen.se/x/QYB3Aw},
+  publisher = {The Swedish Internet Foundation},
+  year = 2023,
+  month = {August},
+}
+
+% Deprecated citation key. Use openfed.ftf in new documents.
 @techreport{ftf,
   author = {Robert Sundin},
   title = {Fedvis Trust Framework},
@@ -155,8 +232,18 @@
   note        = {Work in Progress},
 }
 
+@techreport{openfed.matf-schema,
+  author      = {{The Swedish Internet Foundation}},
+  title       = {MATF Metadata Schema},
+  type        = {Specification},
+  url         = {https://mtlsfed.se/schema/},
+  publisher   = {The Swedish Internet Foundation},
+  year        = {2025},
+}
+
+% Deprecated citation key. Use openfed.matf-schema in new documents.
 @techreport{matf-schema,
-  author      = {The Swedish Internet Foundation},
+  author      = {{The Swedish Internet Foundation}},
   title       = {MATF Metadata Schema},
   type        = {Specification},
   url         = {https://mtlsfed.se/schema/},
@@ -234,4 +321,185 @@
   version = {1.0},
   date    = {2023-12-11},
   url     = {https://www.oidc.se/specifications/swedish-oidc-profile-1_0.html}
+}
+
+@techreport{RFC5480,
+  author      = {Sean Turner and Daniel R. L. Brown and Kelvin Yiu and Russ Housley and Tim Polk},
+  title       = {{Elliptic Curve Cryptography Subject Public Key Information}},
+  type        = {RFC},
+  number      = {5480},
+  institution = {RFC Editor},
+  year        = 2009,
+  month       = mar,
+  doi         = {10.17487/RFC5480},
+  url         = {https://www.rfc-editor.org/info/rfc5480},
+}
+
+@techreport{RFC6749,
+  editor      = {Dick Hardt},
+  title       = {{The OAuth 2.0 Authorization Framework}},
+  type        = {RFC},
+  number      = {6749},
+  institution = {RFC Editor},
+  year        = 2012,
+  month       = oct,
+  doi         = {10.17487/RFC6749},
+  url         = {https://www.rfc-editor.org/info/rfc6749},
+}
+
+@techreport{RFC6819,
+  author      = {Torsten Lodderstedt and Mark McGloin and Phil Hunt},
+  title       = {{OAuth 2.0 Threat Model and Security Considerations}},
+  type        = {RFC},
+  number      = {6819},
+  institution = {RFC Editor},
+  year        = 2013,
+  month       = jan,
+  doi         = {10.17487/RFC6819},
+  url         = {https://www.rfc-editor.org/info/rfc6819},
+}
+
+@techreport{RFC7517,
+  author      = {Michael B. Jones},
+  title       = {{JSON Web Key (JWK)}},
+  type        = {RFC},
+  number      = {7517},
+  institution = {RFC Editor},
+  year        = 2015,
+  month       = may,
+  doi         = {10.17487/RFC7517},
+  url         = {https://www.rfc-editor.org/info/rfc7517},
+}
+
+@techreport{RFC7519,
+  author      = {Michael B. Jones and John Bradley and Nat Sakimura},
+  title       = {{JSON Web Token (JWT)}},
+  type        = {RFC},
+  number      = {7519},
+  institution = {RFC Editor},
+  year        = 2015,
+  month       = may,
+  doi         = {10.17487/RFC7519},
+  url         = {https://www.rfc-editor.org/info/rfc7519},
+}
+
+@techreport{RFC7636,
+  author      = {Nat Sakimura and John Bradley and Naveen Agarwal},
+  title       = {{Proof Key for Code Exchange by OAuth Public Clients}},
+  type        = {RFC},
+  number      = {7636},
+  institution = {RFC Editor},
+  year        = 2015,
+  month       = sep,
+  doi         = {10.17487/RFC7636},
+  url         = {https://www.rfc-editor.org/info/rfc7636},
+}
+
+@techreport{RFC8414,
+  author      = {Michael B. Jones and Nat Sakimura and John Bradley},
+  title       = {{OAuth 2.0 Authorization Server Metadata}},
+  type        = {RFC},
+  number      = {8414},
+  institution = {RFC Editor},
+  year        = 2018,
+  month       = jun,
+  doi         = {10.17487/RFC8414},
+  url         = {https://www.rfc-editor.org/info/rfc8414},
+}
+
+@techreport{RFC8705,
+  author      = {Brian Campbell and John Bradley and Nat Sakimura and Torsten Lodderstedt},
+  title       = {{OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens}},
+  type        = {RFC},
+  number      = {8705},
+  institution = {RFC Editor},
+  year        = 2020,
+  month       = feb,
+  doi         = {10.17487/RFC8705},
+  url         = {https://www.rfc-editor.org/info/rfc8705},
+}
+
+@techreport{RFC9700,
+  author      = {Torsten Lodderstedt and John Bradley and Andrey Labunets and Daniel Fett},
+  title       = {{Best Current Practice for OAuth 2.0 Security}},
+  type        = {RFC},
+  number      = {9700},
+  institution = {RFC Editor},
+  year        = 2025,
+  month       = jan,
+  doi         = {10.17487/RFC9700},
+  url         = {https://www.rfc-editor.org/info/rfc9700},
+}
+
+@techreport{RFC10070,
+  author      = {Michael B. Jones and Brian Campbell and Chuck Mortimore and Filip Skokan},
+  title       = {{Updates to OAuth 2.0 JSON Web Token (JWT) Client Authentication and Assertion-Based Authorization Grants}},
+  type        = {RFC},
+  number      = {10070},
+  institution = {RFC Editor},
+  year        = 2026,
+  month       = nov,
+  doi         = {10.17487/RFC10070},
+  url         = {https://www.rfc-editor.org/info/rfc10070},
+}
+
+@misc{OpenID.Discovery,
+  author  = {Nat Sakimura and John Bradley and Michael B. Jones and Edmund Jay},
+  title   = {{OpenID Connect Discovery 1.0 incorporating errata set 2}},
+  date    = {2023-12-15},
+  url     = {https://openid.net/specs/openid-connect-discovery-1_0-errata2.html}
+}
+
+@misc{OpenID.Registration,
+  author  = {Nat Sakimura and John Bradley and Michael B. Jones},
+  title   = {{OpenID Connect Dynamic Client Registration 1.0 incorporating errata set 2}},
+  date    = {2023-12-15},
+  url     = {https://openid.net/specs/openid-connect-registration-1_0-errata2.html}
+}
+
+@misc{OpenID.Unmet-AuthnReq,
+  author  = {Torsten Lodderstedt},
+  title   = {{OpenID Connect Core Error Code unmet\_authentication\_requirements}},
+  date    = {2022-11-17},
+  url     = {https://openid.net/specs/openid-connect-unmet-authentication-requirements-1_0-final.html}
+}
+
+@misc{OIDC.Sweden.Claims,
+  author  = {{Swedish OpenID Connect Working Group, OIDC Sweden}},
+  title   = {{Claims and Scopes Specification for the Swedish OpenID Connect Profile}},
+  version = {1.0},
+  date    = {2023-12-11},
+  url     = {https://www.oidc.se/specifications/swedish-oidc-claims-specification-1_0.html}
+}
+
+@techreport{NIST.800-52.Rev2,
+  author      = {Kerry A. McKay and David A. Cooper},
+  title       = {{Guidelines for the Selection, Configuration, and Use of Transport Layer Security (TLS) Implementations}},
+  type        = {NIST Special Publication},
+  number      = {800-52 Revision 2},
+  institution = {National Institute of Standards and Technology},
+  date        = {2019-08},
+  doi         = {10.6028/NIST.SP.800-52r2},
+  url         = {https://doi.org/10.6028/NIST.SP.800-52r2}
+}
+
+@techreport{NIST.800-131A.Rev2,
+  author      = {Elaine Barker and Allen Roginsky},
+  title       = {{Transitioning the Use of Cryptographic Algorithms and Key Lengths}},
+  type        = {NIST Special Publication},
+  number      = {800-131A Revision 2},
+  institution = {National Institute of Standards and Technology},
+  date        = {2019-03},
+  doi         = {10.6028/NIST.SP.800-131Ar2},
+  url         = {https://doi.org/10.6028/NIST.SP.800-131Ar2}
+}
+
+@techreport{openfed.saml-websso-technology-profile,
+  author      = {Stefan Halén},
+  title       = {{SAML WebSSO Technology Profile}},
+  type        = {Technical Profile},
+  number      = {V1.0.0},
+  institution = {The Swedish Internet Foundation},
+  date        = {2023-03-06},
+  url         = {https://wiki.federationer.internetstiftelsen.se/x/BICFAg}
 }

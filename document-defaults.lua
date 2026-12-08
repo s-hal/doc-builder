@@ -31,10 +31,22 @@ function Table(tbl)
 end
 
 function Pandoc(doc)
-  -- Citeproc already uses a final Markdown heading as the bibliography title.
-  local last = doc.blocks[#doc.blocks]
-  if doc.meta['reference-section-title'] == nil and not (last and last.t == 'Header') then
-    doc.meta['reference-section-title'] = 'References'
-    return doc
+  local hidden = doc.meta['doc-builder-nocite']
+  if hidden then
+    -- --metadata-file is merged after the reader runs. Keep its nocite values.
+    local existing = doc.meta.nocite
+    doc.meta.nocite = existing and pandoc.MetaList({existing, hidden}) or hidden
+    doc.meta['doc-builder-nocite'] = nil
   end
+
+  -- Explicit placement lets us keep the author's heading and numbering.
+  -- Citeproc otherwise marks a final Markdown heading as unnumbered.
+  local has_refs = false
+  doc:walk({Div = function(div)
+    if div.identifier == 'refs' then has_refs = true end
+  end})
+  if not has_refs then
+    doc.blocks:insert(pandoc.Div({}, pandoc.Attr('refs', {'doc-builder-auto-refs'})))
+  end
+  return doc
 end

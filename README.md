@@ -77,8 +77,37 @@ Edit `../doc-folder/profile.md` to define the actual content of your document.
 
 The shared PDF template shades table headers and alternates the background of
 body rows. Headers repeat when a Markdown table continues on another page.
-Doc Builder uses **References** as the default heading for an appended
-bibliography. Authors can supply their own heading in Markdown.
+
+### Citations and references
+
+Cite entries from `references.bib` by key in the Markdown body. Doc Builder
+generates a numbered **References** section with a subsection for each group
+that has entries.
+
+| Markdown | Result |
+| --- | --- |
+| `[@OpenID.Core]` | Cite an informative reference (the default). |
+| `[@!OpenID.Core]` | Cite a normative reference. |
+| `[@?OpenID.Core]` | Explicitly cite an informative reference. |
+| `[@-OpenID.Core]` | Include the entry in the bibliography without showing a citation here. |
+
+For example, `BCP 14 [@!RFC2119; @!RFC8174]` renders as
+`BCP 14 [RFC2119], [RFC8174]`. Each key links to its bibliography entry.
+If any citation marks a key normative, its single bibliography entry goes
+under **Normative References**, regardless of citation order. All other
+entries go under **Informative References**.
+
+Each reference subsection lists entries alphabetically by key. For new
+OpenFed specifications, use keys such as `openfed.grie` and
+`openfed.matf-schema`. A deprecated key still prints as written. Use one key
+per edition in a document, since citing both a preferred key and its deprecated
+counterpart produces two bibliography entries.
+
+Inline code and code blocks can show the syntax literally. To use a custom
+bibliography heading, end the body with that Markdown heading.
+
+Use ordinary text for reference-style link labels such as `[profile]`.
+Doc Builder interprets a label such as `[@!OpenID.Core]` as a citation.
 
 ## Building the document
 
